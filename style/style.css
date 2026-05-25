@@ -1,0 +1,200 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Catamaran:wght@400;700&family=Open+Sans:wght@400;700;800&family=Ruda:wght@400;700;900&display=swap');
+
+.container {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    background: none;
+    overflow-x: hidden;
+}
+
+
+.background-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('https://images.pexels.com/photos/298864/pexels-photo-298864.jpeg?auto=compress&cs=tinysrgb&w=1600');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    z-index: -1;
+}
+
+
+.yellow-stripe {
+    position: absolute;
+    background-color: #FFBD59;
+    z-index: 0;
+}
+
+.stripe-1 {
+    width: 100%;
+    height: 6px;
+    top: 18%;
+    left: 0;
+}
+
+.stripe-2 {
+    width: 100%;
+    height: 6px;
+    top: 48%;
+    left: 0;
+}
+
+.stripe-3 {
+    width: 100%;
+    height: 6px;
+    top: 78%;
+    left: 0;
+}
+
+
+.content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 60px 20px;
+    color: #fff;
+}
+
+
+.title {
+    font-family: 'Ruda', sans-serif;
+    font-size: 4.5rem;
+    font-weight: 900;
+    letter-spacing: 10px;
+    margin-bottom: 0.25rem;
+    text-transform: uppercase;
+}
+
+
+.sale {
+    font-family: 'Ruda', sans-serif;
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: #B88940;
+    margin-bottom: 0.25rem;
+    text-transform: uppercase;
+}
+
+
+.offer {
+    font-family: 'Ruda', sans-serif;
+    font-size: 3rem;
+    font-weight: 900;
+    margin: 15px 0;
+    letter-spacing: 4px;
+}
+
+
+.description {
+    font-family: 'Catamaran', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 400;
+    margin-bottom: 50px;
+}
+
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    margin: 40px 0;
+}
+
+.product-card {
+    text-align: center;
+    min-width: 120px;
+}
+
+
+.product-name {
+    font-family: 'Catamaran', sans-serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+
+.product-price {
+    font-family: 'Catamaran', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: #FFBD59;
+}
+
+
+.fashion-block {
+    margin-top: 60px;
+    padding: 20px 40px;
+    width: 65%;
+    margin-left: auto;
+    margin-right: auto;
+    overflow: hidden;
+}
+
+
+.fashion-text {
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 800;
+    font-size: 2.2rem;
+    color: #B88940;
+    float: left;
+    width: 40%;
+    text-align: right;
+    padding-right: 25px;
+    text-transform: uppercase;
+}
+
+.fashion-description {
+    font-family: 'Catamaran', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: #fff;
+    float: right;
+    width: 50%;
+    text-align: left;
+    padding-left: 25px;
+}
+
+.clearfix {
+    clear: both;
+}
+
+
+@media (max-width: 768px) {
+    .title { font-size: 2.5rem; letter-spacing: 5px; }
+    .sale { font-size: 2rem; }
+    .offer { font-size: 2rem; }
+    .description { font-size: 1rem; }
+    .products { gap: 30px; }
+    .product-name { font-size: 1.3rem; }
+    .product-price { font-size: 1.2rem; }
+    
+    .fashion-block { width: 90%; }
+    .fashion-text {
+        float: none;
+        width: 100%;
+        text-align: center;
+        padding-right: 0;
+        margin-bottom: 15px;
+        font-size: 1.6rem;
+    }
+    .fashion-description {
+        float: none;
+        width: 100%;
+        text-align: center;
+        padding-left: 0;
+    }
+}
